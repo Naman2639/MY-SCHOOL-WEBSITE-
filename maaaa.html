@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>B.S.C.P.M. VIDYALAYA | Anand Ashram</title>
+    
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
+            color: #333;
+            line-height: 1.6;
+            scroll-behavior: smooth;
+        }
+
+        /* Navigation */
+        nav {
+            background: #004d40;
+            color: white;
+            padding: 1rem 5%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            margin: 0;
+        }
+
+        nav ul li { margin-left: 20px; }
+
+        nav ul li a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        /* Hero Section - Using one of your classroom photos */
+        .hero {
+            background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), url('WhatsApp Image 2026-02-02 at 10.41.29 AM (3).jpeg');
+            background-size: cover;
+            background-position: center;
+            height: 70vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            color: white;
+            text-align: center;
+        }
+
+        .hero h1 { font-size: 3rem; margin-bottom: 10px; padding: 0 20px; }
+
+        .btn {
+            background: #ffc107;
+            color: #333;
+            padding: 12px 30px;
+            text-decoration: none;
+            border-radius: 5px;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        /* Gallery Section */
+        .gallery-section {
+            padding: 60px 10%;
+            text-align: center;
+            background: #fff;
+        }
+
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 15px;
+            margin-top: 30px;
+        }
+
+        .gallery-item {
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+            background: #f9f9f9;
+        }
+
+        .gallery-item img {
+            width: 100%;
+            height: 250px;
+            object-fit: cover;
+            display: block;
+            transition: transform 0.4s;
+        }
+
+        .gallery-item:hover img { transform: scale(1.05); }
+
+        .caption {
+            padding: 10px;
+            font-weight: bold;
+            background: #004d40;
+            color: white;
+        }
+
+        /* Form & Features Styles */
+        .features { display: flex; justify-content: space-around; flex-wrap: wrap; padding: 40px 10%; background: #f4f4f4; }
+        .card { background: white; padding: 20px; width: 28%; min-width: 250px; margin: 10px; border-radius: 8px; text-align: center; box-shadow: 0 2px 5px rgba(0,0,0,0.1); }
+        
+        .enrollment-section { padding: 60px 10%; background: #f4f4f4; text-align: center; }
+        .enroll-form { max-width: 500px; margin: 30px auto; text-align: left; padding: 30px; background: white; border-radius: 10px; box-shadow: 0 4px 15px rgba(0,0,0,0.1); }
+        .form-group { margin-bottom: 15px; }
+        .form-group label { display: block; margin-bottom: 5px; font-weight: bold; }
+        .form-group input, .form-group select { width: 100%; padding: 10px; border: 1px solid #ccc; border-radius: 5px; }
+        .submit-btn { width: 100%; background: #004d40; color: white; padding: 12px; border: none; border-radius: 5px; cursor: pointer; font-weight: bold; }
+
+        footer { text-align: center; padding: 20px; background: #333; color: white; }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <div class="logo">B.S.C.P.M. VIDYALAYA</div>
+        <ul>
+            <li><a href="#">Home</a></li>
+            <li><a href="#gallery">Gallery</a></li>
+            <li><a href="#enroll">Enroll Now</a></li>
+        </ul>
+    </nav>
+
+    <header class="hero">
+        <h1>B.S.C.P.M. VIDYALAYA (ANAND ASHRAM)</h1>
+        <p>Advanced Learning with Smart Technology for Classes 1-8</p>
+        <a href="#enroll" class="btn">Register Today</a>
+    </header>
+
+    <section class="features">
+        <div class="card"><h3>🎓 Expert Staff</h3><p>Graduated & Experienced Teachers.</p></div>
+        <div class="card"><h3>📺 Smart Media</h3><p>Projectors & TVs in Every Class.</p></div>
+        <div class="card"><h3>💻 Future Ready</h3><p>Weekly Coding Classes Available.</p></div>
+    </section>
+
+    <section id="gallery" class="gallery-section">
+        <h2>School Life & Facilities</h2>
+        <p>Actual photos from our Smart Classrooms and Labs</p>
+        
+        <div class="gallery-grid">
+            <div class="gallery-item">
+                <img src="WhatsApp Image 2026-02-02 at 10.41.28 AM.jpeg" alt="Classroom">
+                <div class="caption">Focus on Learning</div>
+            </div>
+            <div class="gallery-item">
+                <img src="WhatsApp Image 2026-02-02 at 10.41.29 AM (1).jpeg" alt="TV Facility">
+                <div class="caption">TV Aided Education</div>
+            </div>
+            <div class="gallery-item">
+                <img src="WhatsApp Image 2026-02-02 at 10.41.29 AM (2).jpeg" alt="Interaction">
+                <div class="caption">Interactive Teaching</div>
+            </div>
+            <div class="gallery-item">
+                <img src="WhatsApp Image 2026-02-02 at 10.41.29 AM (3).jpeg" alt="Projector Class">
+                <div class="caption">Projector Based Lessons</div>
+            </div>
+            <div class="gallery-item">
+                <img src="WhatsApp Image 2026-02-02 at 10.41.29 AM.jpeg" alt="Digital Tools">
+                <div class="caption">Digital Classroom Tools</div>
+            </div>
+            <div class="gallery-item">
+                <img src="WhatsApp Image 2026-02-02 at 10.41.30 AM.jpeg" alt="Smart Class">
+                <div class="caption">Modern Infrastructure</div>
+            </div>
+        </div>
+    </section>
+
+    <section id="enroll" class="enrollment-section">
+        <h2>Admission Form</h2>
+        <form action="https://formspree.io/f/your_id" method="POST" class="enroll-form">
+            <div class="form-group">
+                <label>Student Name</label>
+                <input type="text" name="name" required>
+            </div>
+            <div class="form-group">
+                <label>Class</label>
+                <select name="class">
+                    <option>Class 1 to 8</option>
+                </select>
+            </div>
+            <div class="form-group">
+                <label>Parent Contact</label>
+                <input type="tel" name="phone" required>
+            </div>
+            <button type="submit" class="submit-btn">Submit Now</button>
+        </form>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 B.S.C.P.M. VIDYALAYA (ANAND ASHRAM)</p>
+    </footer>
+
+</body>
+</html>
